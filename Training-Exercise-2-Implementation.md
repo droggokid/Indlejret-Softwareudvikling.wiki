@@ -265,7 +265,7 @@ int main()
 </code></pre>
 
 her kan vi se at bilerne, hvor end rodet det ser ud, alle kan komme ind og ud af p-pladsen:
-![](https://redweb.ece.au.dk/sw3isu-e23/attachments/download/737/multipleCars.png)
+<img width="277" alt="multipleCars" src="https://github.com/droggokid/Indlejret-Softwareudvikling/assets/73861467/1627388c-9dc2-4f41-9ce5-2b9739ef6493">
 
 *Explain what pthread_cond_broadcast(cond) does and argue as to why you needed or didnt need it:*
 
