@@ -1,6 +1,6 @@
-h1. 1. The first makefile
+# h1. 1. The first makefile
 
-h2. 1.1 The ”Hello World” program
+## h2. 1.1 The ”Hello World” program
 
 <pre><code class="cpp">
 #include <iostream>
@@ -21,7 +21,7 @@ stud@DeveloperVM:~/isu/lektion2/test$ ./hello
 Hello World!
 </code></pre>
 
-h2. 1.2 Makefile basics
+## h2. 1.2 Makefile basics
 
 * *What is a target?*
 Et target er det mål, som makefilen prøver at opnå. Det er altid en fil som der skal laves.
@@ -62,7 +62,7 @@ De er makefile macros eller variabler der indeholder compiler flags til C og C++
 * *What does $(SOURCES : .cpp = .o) mean? Any spaces in this text???*
 Her betyder det at der kopieres alle filer fra SOURCES. De filer i SOURCES med ’.cpp’ som slut og erstattes med ’.o’-filer. De filer der ikke har .cpp i slutningen kopieres bliver ikke rørt ved.
 
-h2. 1.3 Writing the makefile
+## h2. 1.3 Writing the makefile
 
 Med makefilen skrevet nedenfor
 <pre><code class="c">
