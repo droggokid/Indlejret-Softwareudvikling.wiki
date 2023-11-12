@@ -1,4 +1,4 @@
-h1. Welcome to the Indlejret-Softwareudvikling wiki!
+# Welcome to the Indlejret-Softwareudvikling wiki!
 
 * [[Building C/C++ programs for host n target]]
 
